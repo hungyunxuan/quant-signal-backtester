@@ -1,5 +1,5 @@
 
-# quant-signal-backtester
+# Quant Equity Alpha Signal Research & Backtester 
 
 Research and backtesting toolkit for **equity alpha signals**. It loads daily market data (Adj Close + Volume) for a small equity universe, augments with **macro** (VIX, SOFR), engineers cross‑sectional & time‑series features, and evaluates both **classic ML** models and a **deep-learning** ranker (Temporal Convolutional Network, TCN) using **walk‑forward** backtests with realistic trading frictions.
 
